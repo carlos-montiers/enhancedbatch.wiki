@@ -7,9 +7,11 @@
 - **DA.1** - Unquoted whitespace, `,` `;` and `=` always act as argument delimiter, cannot be escaped
 - **DA.2** - Impossible to escape closing `"`
 
-## Define Environment Variable with SET (DV):
+## Define Environment Variable with `SET` (DV):
 - **DV.1** - Variable name cannot contain `=`.
 - **DV.2** - All other characters are valid, though some may be difficult or impossible to expand in some contexts
+- **DV.3** - `SET /P` is limited to reading a maximum of 1023 characters, of which the last two are typically `CRLF`(0x1D0x1A).
+- **DV.4** - `SET /`P only recognizes line terminators of `CRLF` or `LFCR`.
 
 ## Define FOR Variable (DF):
 - **DF.1** - Limit of 32 variables per FOR
