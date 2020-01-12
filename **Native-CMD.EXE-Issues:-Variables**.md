@@ -1,5 +1,3 @@
-# Native CMD.EXE Issues: Variables
-
 ## General Issues (G):
 - **G.1** - `0x00`(null) cannot be used anywhere
 - **G.2** - All strings are limited to maximum of 8191 characters (often times less)
