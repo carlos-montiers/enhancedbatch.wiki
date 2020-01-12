@@ -11,7 +11,7 @@
 - **DV.1** - Variable name cannot contain `=`.
 - **DV.2** - All other characters are valid, though some may be difficult or impossible to expand in some contexts
 - **DV.3** - `SET /P` is limited to reading a maximum of 1023 characters, of which the last two are typically `CR` `LF`(0x1D 0x1A).
-- **DV.4** - `SET /`P only recognizes line terminators of `CR` `LF` or `LF` `CR`. So it cannot read files using the 'nix standard of `LF`.
+- **DV.4** - `SET /`P only recognizes line terminators of `CR` `LF` or `LF` `CR`. So it cannot read files that use the 'nix standard of `LF`.
 
 ## Define FOR Variable (DF):
 - **DF.1** - Limit of 32 variables per FOR
