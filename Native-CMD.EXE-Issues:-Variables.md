@@ -48,7 +48,7 @@ So it is awkward to work with character ranges that are not ASCII alpha-numeric
     - **XVP.6** - Find cannot contain `=`
     - **XVP.7** - Find cannot begin with `*` literal
     - **XVP.8** - Replace cannot contain `%`
-    - **XVP.9** - Replace cannot contain 0x0D (stripped out by phase 1.5)
+    - **XVP.9** - Replace cannot contain `CR`(0x0D) (stripped out by phase 1.5)
 - **XVP.10** - Path and dequote modifiers not available
 
 ## For variable expansion (XF):
