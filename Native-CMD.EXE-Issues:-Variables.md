@@ -27,7 +27,7 @@ So it is awkward to work with character ranges that are not ASCII alpha-numeric
 ## Argument Percent Expansion (XA):
 - **XA.1** - No more than 10 arguments (0-9) can be accessed in the same statement
 - **XA.2** - Accessing 10 and above requires `SHIFT`, which is irreversible
-- **XA.3** - `%*` does not honor `SHIFT`, so cannot strip off the first n args and pass the rest to another `CALL`
+- **XA.3** - `%*` does not honor `SHIFT`, so cannot reliably/easily strip off the first n args and pass the rest to another `CALL`
 - **XA.4** - Impossible to reliably retrieve some literal values with poison characters. In some cases `%1` is required, in others `%~1`.  
     For example `&"&"`:
   - If passed as `call script ^^^&"&"` then must be retrieved as `set arg1=%1`  
