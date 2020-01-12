@@ -9,7 +9,8 @@
 
 ## Define Environment Variable with `SET` (DV):
 - **DV.1** - Variable name cannot contain `=`.
-- **DV.2** - All other characters are valid, though some may be difficult or impossible to expand in some contexts
+  - All other characters are valid, though some may be difficult or impossible to expand in some contexts
+- **DV.2** - Dynamic pseudo environment variables like RANDOM, TIME, DATE, etc are broken if a user defines a true environment variable of the same name.
 - **DV.3** - `SET /P` is limited to reading a maximum of 1023 characters, of which the last two are typically `CR` `LF`(0x1D 0x1A).
 - **DV.4** - `SET /`P only recognizes line terminators of `CR` `LF` or `LF` `CR`. So it cannot read files that use the 'nix standard of `LF`.
 
