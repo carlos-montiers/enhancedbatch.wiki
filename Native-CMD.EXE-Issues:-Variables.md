@@ -2,6 +2,14 @@
 - **G.1** - `0x00`(null) cannot be used anywhere
 - **G.2** - All strings are limited to maximum of 8191 characters (often times less)
 - **G.3** - No simple method to reliably transport any environment variable value across ENDLOCAL barrier
+- **G.4** - Efficient nested variable expansion is limited to 4 levels (percent, FOR, delayed, SET /A)  
+    Going beyond 4 levels requires either
+  - One or more CALL statements coupled with percent expansion, as in `CALL %%var%%`
+    - Very slow
+    - Inconsistent syntax between batch and command line
+      - Batch requires doubling enclosing percents for each level
+      - Command line requires embeded `^`, again doubled for each level
+  - Nested FOR loops coupled with delayed expansion, which is very verbose,
 
 ## Define Argument (DA):
 - **DA.1** - Unquoted whitespace, `,` `;` and `=` always act as argument delimiter, cannot be escaped
