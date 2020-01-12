@@ -15,8 +15,8 @@
 - **DF.1** - Limit of 32 variables per FOR
 - **DF.2** - All variables must map within the first 32 tokens in the source string
 - **DF.3** - An attempt to assign more than 32 variables with one FOR silently fails without setting ERRORLEVEL.
-- **DF.4** - Order of characters is based on Unicode code point, which is not common knowledge except for a-z, A-Z, 0-9
-    So it is awkward to work with character ranges that are not ASCII alpha-numeric
+- **DF.4** - Order of characters is based on Unicode code point, which is not common knowledge except for a-z, A-Z, 0-9.
+        So it is awkward to work with character ranges that are not ASCII alpha-numeric
 - **DF.5** - The following characters cannot be used as the base variable:
     `TAB`(0x09) `LF`(0x0A) `VT`(0x0B) `FF`(0x0C) `CR`(0x0D) `,` `;` `=` `NBSP`(0xFF with Western European code page)
 - **DF.6** - `SUB`(0x1A) literal cannot be used as the base variable, it must be assigned indirectly through `%var%`
@@ -27,7 +27,8 @@
 - **XA.3** - `%*` does not honor `SHIFT`, so cannot strip off the first n args and pass the rest to another `CALL`
 - **XA.4** - Impossible to reliably retrieve some literal values with poison characters. In some cases `%1` is required, in others `%~1`.  
     For example `&"&"`:
-  - If passed as `call script ^^^&"&"` then must be retrieved as `set arg1=%1` or `set ^"arg1=%1^"`
+  - If passed as `call script ^^^&"&"` then must be retrieved as `set arg1=%1`  
+        or `set ^"arg1=%1^"`
   - If passed as `call script "&"^^^&""` then must be retrieved as `set "arg1=%~1"`
 - **XA.5** - `!` literals (and sometimes `^`) must be escaped by CALLer if delayed expansion is enabled during expansion. This is an extra burden on both the documenter of the script, as well as the user (CALLer)
 - **XA.6** - Substring/Find-Replace modifiers not available
