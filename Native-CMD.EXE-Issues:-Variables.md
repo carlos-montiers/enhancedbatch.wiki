@@ -54,7 +54,7 @@ So it is awkward to work with character ranges that are not ASCII alpha-numeric
   - Find/Replace restrictions
     - **XVP.5** - Find always ignores case
     - **XVP.6** - Find cannot contain `=`
-    - **XVP.7** - Find cannot begin with `*` literal
+    - **XVP.7** - Find cannot begin with `*` or `~` literal
     - **XVP.8** - Replace cannot contain `%`
     - **XVP.9** - Replace cannot contain `CR`(0x0D) (stripped out by phase 1.5)
 - **XVP.10** - Path and dequote modifiers not available
@@ -78,6 +78,6 @@ So it is awkward to work with character ranges that are not ASCII alpha-numeric
   - Find/Replace restrictions:
     - **XVD.4** - Find always ignores case
     - **XVD.5** - Find cannot contain `=`
-    - **XVD.6** - Find cannot begin with `*` literal
+    - **XVD.6** - Find cannot begin with `*` or `~` literal
     - **XVD.7** - Replace cannot contain `!`
 - **XVD.8** - Path and dequote modifiers not available
